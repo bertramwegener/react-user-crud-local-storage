@@ -45,13 +45,13 @@ export default function UserForm({ onSubmit, onCancel, user }) {
 
   return (
     <form onSubmit={handleOnSubmit}>
-      <label htmlFor="">Name</label>
+      <label htmlFor="name">Name</label>
       <input id="name" type="text" value={name} placeholder="Type a name" onChange={e => setName(e.target.value)} />
       <label htmlFor="title">Title</label>
       <input id="title" type="text" value={title} placeholder="Type a title" onChange={e => setTitle(e.target.value)} />
       <label htmlFor="mail">Mail</label>
       <input id="mail" type="mail" value={mail} placeholder="Type a mail" onChange={e => setMail(e.target.value)} />
-      <label htmlFor="mail">Image URL</label>
+      <label htmlFor="url">Image URL</label>
       <input type="url" value={image} placeholder="Paste image url" onChange={e => setImage(e.target.value)} />
       <label htmlFor="image-preview"></label>
       <img
